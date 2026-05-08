@@ -1,0 +1,38 @@
+name,address,city,state,latitude,longitude,price
+Shell,1401 S 1st St,Austin,TX,30.2500,-97.7386,3.49
+Chevron,1001 Folsom St,San Francisco,CA,37.7833,-122.4080,4.19
+BP,350 5th Ave,New York,NY,40.7484,-73.9857,3.99
+Exxon,2000 S Michigan Ave,Chicago,IL,41.8592,-87.6244,3.59
+Mobil,1600 Pennsylvania Ave NW,Washington,DC,38.8977,-77.0365,3.89
+76,700 N Central Ave,Phoenix,AZ,33.4531,-112.0720,3.75
+Shell,900 N Michigan Ave,Chicago,IL,41.8964,-87.6241,3.62
+Arco,9700 International Dr,Orlando,FL,28.4297,-81.4703,3.35
+Chevron,1 World Trade Center,New York,NY,40.7127,-74.0134,4.09
+BP,401 S Jackson St,Seattle,WA,47.6009,-122.3294,4.29
+Exxon,1313 Disneyland Dr,Anaheim,CA,33.8121,-117.9190,4.49
+Shell,1000 Gratiot Ave,Detroit,MI,42.3344,-83.0458,3.69
+Mobil,1010 W Main St,Kansas City,MO,39.0989,-94.5814,3.59
+76,3500 E 5th St,Long Beach,CA,33.7701,-118.1937,4.15
+Chevron,550 South Hope St,Los Angeles,CA,34.0469,-118.2570,4.25
+BP,500 S Grand Ave,Los Angeles,CA,34.0486,-118.2568,4.22
+Exxon,715 S 3rd St,Minneapolis,MN,44.9778,-93.2719,3.65
+Shell,3400 Peachtree Rd NE,Atlanta,GA,33.8410,-84.3713,3.79
+Mobil,430 N Michigan Ave,Chicago,IL,41.8917,-87.6242,3.58
+BP,1234 Market St,Philadelphia,PA,39.9526,-75.1652,3.95
+Shell,6000 W Broad St,Columbus,OH,39.9612,-83.0198,3.49
+Chevron,500 W Markland Ave,Terre Haute,IN,39.4670,-87.4139,3.55
+BP,4700 Winchester Pike,Dayton,OH,39.7281,-84.1934,3.47
+Exxon,2750 W 12th St,Indianapolis,IN,39.7767,-86.1857,3.52
+Mobil,3300 Cherry Valley Ave,Belmont,NY,42.5896,-79.6570,3.65
+Shell,8101 Cleveland Ave NW,Canton,OH,40.8037,-81.3904,3.44
+76,2501 N Summit St,Toledo,OH,41.6590,-83.5552,3.39
+BP,1030 E Pike St,Jackson,OH,39.0458,-82.6417,3.58
+Exxon,1313 US-68,Nashville,TN,36.1627,-86.7816,3.69
+BP,5965 N High St,Columbus,OH,39.9761,-82.9950,3.45
+Shell,862 N Meridian Rd,Columbus,OH,39.9904,-82.9605,3.49
+BP,1500 Euclid Ave,Cleveland,OH,41.5080,-81.6920,3.49
+Shell,6600 Detroit Ave,Cleveland,OH,41.4874,-81.7894,3.46
+76,700 W Superior Ave,Cleveland,OH,41.5001,-81.6934,3.44
+Exxon,1201 W Jefferson Blvd,Fort Wayne,IN,41.0840,-85.1494,3.39
+Shell,6601 W Jefferson Blvd,Fort Wayne,IN,41.0770,-85.1900,3.42
+BP,1401 S Calhoun St,Fort Wayne,IN,41.0740,-85.1394,3.38
